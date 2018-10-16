@@ -27,18 +27,22 @@ Welcome to the Settler wiki!
 
 ## how_to_test
 
+* create instance
 ```
 $ vagrant up --no-provision
 ```
 
+* backup
 ```
 $  vagrant snapshot take [vm-name] <SNAPSHOT_NAME>
 ```
 
+* run provision
 ```
 $ vagrant provision
 ```
 
+* rollback
 ```
 $ vagrant snapshot go [vm-name] <SNAPSHOT_NAME>
 ```
