@@ -5,6 +5,7 @@ Welcome to the Settler wiki!
 
 * [provisioning time](#provisioning_time)
 * [how_to_update_vbox](#how_to_update_vbox)
+* [how_to_test](#how_to_test)
 
 ---
 
