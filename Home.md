@@ -11,7 +11,7 @@ Welcome to the Settler wiki!
 
 | env_prodev | env_devmng | env_deploy |
 | :-----: | :-----: | :-----: |
-| ○       | 30 min  | ○       |
+| ○       | 30 min  | 16min   |
 
 * Machine Spec
   * OS:windows10 pro
