@@ -24,3 +24,23 @@ Welcome to the Settler wiki!
 
 1. Check [here](https://app.vagrantup.com/boxes/search).
 2. Modify vbox name.
+
+## how_to_test
+
+```
+$ vagrant up --no-provision
+```
+
+```
+$  vagrant snapshot take [vm-name] <SNAPSHOT_NAME>
+```
+
+```
+$ vagrant provision
+```
+
+```
+$ vagrant snapshot go [vm-name] <SNAPSHOT_NAME>
+```
+
+https://github.com/dergachev/vagrant-vbox-snapshot
