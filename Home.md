@@ -23,4 +23,4 @@ Welcome to the Settler wiki!
 ## how_to_update_vbox
 
 1. Check [here](https://app.vagrantup.com/boxes/search).
-2. Modyfy vbox name.
+2. Modify vbox name.
