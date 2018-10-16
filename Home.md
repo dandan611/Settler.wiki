@@ -4,6 +4,7 @@ Welcome to the Settler wiki!
 ## Table of Contents
 
 * [provisioning time](#provisioning_time)
+* [how_to_update_vbox](#how_to_update_vbox)
 
 ---
 
@@ -18,3 +19,8 @@ Welcome to the Settler wiki!
   * Core:Intel Core i5
   * HDD:250GB
   * Memory:8GB
+
+## how_to_update_vbox
+
+1. Check [here](https://app.vagrantup.com/boxes/search).
+2. Modyfy vbox name.
