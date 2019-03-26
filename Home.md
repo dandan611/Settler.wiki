@@ -49,3 +49,36 @@ $ vagrant snapshot go [vm-name] <SNAPSHOT_NAME>
 ```
 
 https://github.com/dergachev/vagrant-vbox-snapshot
+
+
+# personal Setting 
+
+## git
+
+```
+$ git config --global user.name dandan611
+$ git config --global user.email kohonen_rnn@hotmail.co.jp
+```
+
+## github
+
+```
+$ ssh-keygen -t rsa -b 4096 -C "kohonen_rnn@hotmail.co.jp"
+$ cat /home/vagrant/.ssh/id_rsa.pub
+```
+
+## mkvirtualenv
+
+```
+[vagrant@localhost ~]$ mkdir .pyenv
+[vagrant@localhost ~]$ cd ~/.pyenv
+[vagrant@localhost .pyenv]$ cat << EOS > ~/.bashrc
+### Virtualenvwrapper
+if [ -f /usr/bin/virtualenvwrapper.sh ]; then
+    export WORKON_HOME=$HOME/.pyenv
+    export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3.6
+    source /usr/bin/virtualenvwrapper.sh
+fi
+EOS
+[vagrant@localhost .pyenv]$ source ~/.bashrc
+```
