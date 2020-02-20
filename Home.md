@@ -82,3 +82,27 @@ fi
 EOS
 [vagrant@localhost .pyenv]$ source ~/.bashrc
 ```
+## トラブルシュート
+
+```
+$ ssh vagrant@192.168.10.10
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
+Someone could be eavesdropping on you right now (man-in-the-middle attack)!
+It is also possible that a host key has just been changed.
+The fingerprint for the ECDSA key sent by the remote host is
+SHA256:BUkLkC96LORwOtYXv6ADoRGmpMlK9KngrTczij8unVk.
+Please contact your system administrator.
+Add correct host key in /home/Mamezou-User/.ssh/known_hosts to get rid of this message.
+Offending ECDSA key in /home/Mamezou-User/.ssh/known_hosts:2
+ECDSA host key for 192.168.10.10 has changed and you have requested strict checking.
+Host key verification failed.
+```
+下記を打つ
+
+```
+$ ssh-keygen -R
+```
+
