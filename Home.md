@@ -103,6 +103,6 @@ Host key verification failed.
 下記を打つ
 
 ```
-$ ssh-keygen -R
+$ ssh-keygen -R 接続できなかったIP
 ```
 
